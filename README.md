@@ -1,14 +1,14 @@
 # 🏏 IPL Analytics Dashboard
 
-An interactive **IPL historical analytics dashboard** built with **Python, Pandas, Plotly, and Streamlit**[cite: 1].
+An interactive **IPL historical analytics dashboard** built with **Python, Pandas, Plotly, and Streamlit**
 
-The project analyzes IPL match and ball-by-ball data across **2007/08–2026** (covering **1,243 matches**, **807 players**, and **60 venues**) and turns it into interactive team, player, venue, fielding, and match-strategy insights[cite: 1].
+The project analyzes IPL match and ball-by-ball data across **2007/08–2026** (covering **1,243 matches**, **807 players**, and **60 venues**) and turns it into interactive team, player, venue, fielding, and match-strategy insights
 
 ---
 
 ## 🚀 Live Demo
 
-**Live App:** [Launch IPL Analytics Dashboard](https://gokul-ipl-analytics.streamlit.app/) *(Hosted on Streamlit Community Cloud)*[cite: 1]
+**Live App:** [Launch IPL Analytics Dashboard](https://gokul-ipl-analytics.streamlit.app/) *(Hosted on Streamlit Community Cloud)*
 
 ---
 
