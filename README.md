@@ -1,8 +1,8 @@
 # 🏏 IPL Analytics Dashboard
 
-An interactive **IPL historical analytics dashboard** built with **Python, Pandas, Plotly, and Streamlit**
+An interactive **IPL historical analytics dashboard** built with **Python, Pandas, Plotly, and Streamlit**.
 
-The project analyzes IPL match and ball-by-ball data across **2007/08–2026** (covering **1,243 matches**, **807 players**, and **60 venues**) and turns it into interactive team, player, venue, fielding, and match-strategy insights
+The project analyzes IPL match and ball-by-ball data across **2007/08–2026** (covering **1,243 matches**, **807 players**, and **60 venues**) and turns it into interactive team, player, venue, fielding, and match-strategy insights.
 
 ---
 
@@ -41,10 +41,11 @@ The project analyzes IPL match and ball-by-ball data across **2007/08–2026** (
 * **Data Source:** Ball-by-ball & match-level IPL datasets (Cricsheet)
 
 ---
-
 ## 💻 Run Locally
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Gokulnath251/ipl-analytics-dashboard.git](https://github.com/Gokulnath251/ipl-analytics-dashboard.git)
+   git clone https://github.com/Gokulnath251/ipl-analytics-dashboard.git
    cd ipl-analytics-dashboard
+   pip install -r requirements.txt
+   streamlit run app.py
