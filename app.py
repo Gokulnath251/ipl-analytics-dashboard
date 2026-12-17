@@ -1001,7 +1001,14 @@ if active_tab == "🎯 Bowling Analysis":
             fig = px.line(season_bowling, x="Season", y="Wickets", markers=True, title=f"{bowler} — Wickets by Season")
             st.plotly_chart(fig, use_container_width=True)
 
-        st.info(f"🎯 **{bowler}: {wickets} wickets in {matches_bowled} matches | Best figures: {best_figures} | Economy: {economy:.2f} | Strike rate: {bowling_sr:.2f}.**")
+        st.markdown(
+    f"""
+    <div style="background-color: #1E293B; color: #F8FAFC; padding: 14px 18px; border-radius: 10px; border-left: 4px solid #38BDF8; font-size: 16px;">
+        🎯 <strong>{bowler}: {wickets} wickets in {matches_bowled} matches | Best figures: {best_figures} | Economy: {economy:.2f} | Strike rate: {bowling_sr:.2f}.</strong>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
     else:
         st.info("No bowling data available.")
 
